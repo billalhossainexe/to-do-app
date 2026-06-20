@@ -1,0 +1,88 @@
+#full-body{
+    width: 40%; /* Ba apnar dorkar moto jekono width */
+  margin: 50px auto;
+}
+
+#main-heading{
+    text-align: center;
+    color: aliceblue;
+}
+
+.main-body{
+    background-color: rgb(213, 109, 13);
+    border-radius: 2px solid rgb(0, 255, 140);
+    border-radius: 10px;
+    padding: 2px;
+}
+
+.tasks-input{
+    display: flex;
+  justify-content: space-between;
+  
+}
+
+.main-part{
+      margin: auto 10px auto 10px;
+}
+
+#input{
+    margin-top: 20px;
+    height: 35px;
+    width:75% ;
+    border: 2px solid rgb(196, 198, 196);
+    border-radius: 8px;
+    padding-left: 15px;
+    font-size: 16px;
+
+}
+
+#add-task{
+    border: 5px;
+    background: #d4500e;
+    height: 40px;
+    width: 80px;
+    margin-top: 20px;
+    border-radius: 8px;
+    color: aliceblue;
+    font-size: 17px;
+}
+
+
+.btns{
+    margin-top: 20px;
+    justify-content: space-between;
+    display: flex;
+}
+
+#all-tasks, #active, #completed{
+    height: 35px;
+    width: 30%;
+    background: #d4500e;
+    color: aliceblue;
+    border-radius: 8px;
+    font-size: 17px;
+    border: 0px ;
+}
+
+hr{
+    color: rgb(133, 138, 133);
+}
+
+.updates{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#clear-task{
+    color: #d4500e;
+    background-color: transparent;
+    border: none;
+    font-size: 17px;
+}
+
+#show-task{
+    font-size: 17px;
+    color: rgb(133, 138, 133);
+}
+
